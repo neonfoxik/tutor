@@ -249,7 +249,7 @@ def handle_mark_payment_for_student(call: CallbackQuery):
 
 @admin_permission_callback
 def handle_mark_student_payment(call: CallbackQuery):
-    """Показывает список учеников с пагинацией для отметки оплаты"""
+    """Показывает список учеников с пагинацией для отметки оплаты."""
     bot.edit_message_text(
         chat_id=call.message.chat.id,
         message_id=call.message.message_id,
